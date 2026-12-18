@@ -1,0 +1,57 @@
+#usda 1.0
+(
+    "Self-contained lighting and floor layer (neutral DomeLight + matte light-gray floor, no external disk textures)."
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def "World"
+{
+    def DomeLight "LookDome"
+    {
+        color3f inputs:color = (1, 1, 1)
+        float inputs:intensity = 300
+        custom bool visibleInPrimaryRay = 0
+        float xformOp:rotateZ = 0
+        uniform token[] xformOpOrder = ["xformOp:rotateZ"]
+    }
+
+    def Scope "EnvLooks"
+    {
+        def Material "col_light_gray"
+        {
+            token outputs:surface.connect = </World/EnvLooks/col_light_gray/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.4769998, 0.4769998, 0.4769998)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.65
+                token outputs:surface
+            }
+        }
+    }
+
+    over "GroundPlane"
+    {
+        over "CollisionMesh" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/EnvLooks/col_light_gray> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+        }
+    }
+}
+
+over "Environment"
+{
+    over "defaultLight" (
+        active = false
+    )
+    {
+    }
+}

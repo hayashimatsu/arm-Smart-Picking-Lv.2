@@ -1,0 +1,9 @@
+outputs/*
+!outputs/demo/
+features/yolo/.venv
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+scenes/lab_cell_g1_work.usda
+*.log
