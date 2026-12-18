@@ -117,7 +117,7 @@ Results for the run in section 2 (initial pile: `layout_pile(seed=12, n=26)`, me
 
 | Correct bin | Average per part | Left in basket | Wall hits | Dropped in carry | Empty grasps | Bad placements |
 |---:|---:|---:|---:|---:|---:|---:|
-| **26 / 26** | **6.29 s** (wall-clock time: 9.88 s) | **0** | 1 | 4 | **0** | **0** |
+| **26 / 26** | **6.29 s** | **0** | 1 | 4 | **0** | **0** |
 
 There were 29 attempts in total: 22 succeeded on the first try, 4 were dropped during carry, 1 was released after a failed tug test, and 2 were deliberately aborted because the pre-descent check did not match. Here is how the current picking routine responds (numbers in parentheses correspond to the attempt numbers in the video captions):
 
