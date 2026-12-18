@@ -38,10 +38,10 @@
 開局由 `layout_pile(seed=12, n=26)` 產生（`seed` 是亂數種子：決定零件種類分配、落點與傾倒姿態；同一個 `seed` 可重現完全相同的開局）。影片以模擬時間 1.5 倍速播放；這一場的結果見第 5 節。
 
 <p align="center">
-  <a href="outputs/demo/sort_s12_wrist.mp4">
+  <a href="https://drive.google.com/file/d/1SrwaMMzeLtHaNsU-UM9c840whW8KOrlr/view?usp=sharing">
     <img src="outputs/demo/sort_s12_wrist_thumb.jpg" width="760" alt="點擊播放：seed=12 整場 26 件分揀（手腕相機視角，1.5 倍速）">
   </a>
-  <br><sub>點圖播放 <code>outputs/demo/sort_s12_wrist.mp4</code>（640×508，100 秒，1.5 倍速，18 MB）</sub>
+  <br><sub>點圖於 <a href="https://drive.google.com/file/d/1SrwaMMzeLtHaNsU-UM9c840whW8KOrlr/view?usp=sharing">Google Drive 線上播放</a>（640×508，100 秒，1.5 倍速，18 MB；本機檔：<a href="outputs/demo/sort_s12_wrist.mp4"><code>outputs/demo/sort_s12_wrist.mp4</code></a>）</sub>
 </p>
 
 ---

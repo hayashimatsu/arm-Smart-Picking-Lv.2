@@ -38,10 +38,10 @@ The video below is one complete run of 26 parts, **shown entirely through the wr
 The start is created with `layout_pile(seed=12, n=26)` (`seed` is the random seed: it fixes which parts appear, where they land and how they fall; the same `seed` reproduces exactly the same pile). The video plays at 1.5× simulation time; the results of this run are in section 5.
 
 <p align="center">
-  <a href="outputs/demo/sort_s12_wrist.mp4">
+  <a href="https://drive.google.com/file/d/1SrwaMMzeLtHaNsU-UM9c840whW8KOrlr/view?usp=sharing">
     <img src="outputs/demo/sort_s12_wrist_thumb.jpg" width="760" alt="Click to play: full run of 26 parts, seed=12 (wrist camera, 1.5x)">
   </a>
-  <br><sub>Click to play <code>outputs/demo/sort_s12_wrist.mp4</code> (640×508, 100 s, 1.5×, 18 MB)</sub>
+  <br><sub>Click to watch on <a href="https://drive.google.com/file/d/1SrwaMMzeLtHaNsU-UM9c840whW8KOrlr/view?usp=sharing">Google Drive</a> (640×508, 100 s, 1.5×, 18 MB; local file: <a href="outputs/demo/sort_s12_wrist.mp4"><code>outputs/demo/sort_s12_wrist.mp4</code></a>)</sub>
 </p>
 
 ---

@@ -38,10 +38,10 @@
 開始状態は `layout_pile(seed=12, n=26)` で作ります（`seed` は乱数シードで、部品の種類の割り当て、落下位置、倒れ方を決めます。同じ `seed` なら同じ開始状態を再現できます）。動画はシミュレーション時間の 1.5 倍速です。この回の結果は 5 章にあります。
 
 <p align="center">
-  <a href="outputs/demo/sort_s12_wrist.mp4">
+  <a href="https://drive.google.com/file/d/1SrwaMMzeLtHaNsU-UM9c840whW8KOrlr/view?usp=sharing">
     <img src="outputs/demo/sort_s12_wrist_thumb.jpg" width="760" alt="クリックで再生：seed=12、26 個の仕分け 1 回分（手首カメラ、1.5 倍速）">
   </a>
-  <br><sub>画像をクリックで <code>outputs/demo/sort_s12_wrist.mp4</code> を再生（640×508、100 秒、1.5 倍速、18 MB）</sub>
+  <br><sub>画像をクリックで <a href="https://drive.google.com/file/d/1SrwaMMzeLtHaNsU-UM9c840whW8KOrlr/view?usp=sharing">Google Drive で再生</a>（640×508、100 秒、1.5 倍速、18 MB；ローカル版：<a href="outputs/demo/sort_s12_wrist.mp4"><code>outputs/demo/sort_s12_wrist.mp4</code></a>）</sub>
 </p>
 
 ---
